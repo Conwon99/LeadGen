@@ -398,3 +398,110 @@ body {
   text-align: center;
   padding: 24px 0;
 }
+
+/* ── Group Finder ── */
+.finder-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.region-select {
+  padding: 9px 14px;
+  border: 1.5px solid #ccd0d5;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: #fff;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.region-select:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 3px rgba(24,119,242,0.15);
+}
+
+.finder-results {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.finder-results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.finder-count {
+  font-size: 0.88rem;
+  color: #65676b;
+}
+
+.city-group {
+  border: 1px solid #e4e6ea;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.city-name {
+  background: #f5f6f7;
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #65676b;
+  margin: 0;
+}
+
+.group-option {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 10px 16px;
+  border-top: 1px solid #f0f2f5;
+  cursor: pointer;
+  transition: background 0.12s;
+  flex-wrap: wrap;
+}
+
+.group-option:hover {
+  background: #f7f8fa;
+}
+
+.group-option input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  margin-top: 2px;
+}
+
+.group-option-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  flex-shrink: 0;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.group-option .group-url {
+  font-size: 0.8rem;
+  color: #1877f2;
+  word-break: break-all;
+  text-decoration: none;
+}
+
+.group-option .group-url:hover {
+  text-decoration: underline;
+}

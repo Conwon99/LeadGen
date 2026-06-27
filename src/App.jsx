@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useGroups } from './hooks/useGroups'
+import GroupFinder from './components/GroupFinder'
 import GroupManager from './components/GroupManager'
 import GroupList from './components/GroupList'
 import LeadsModal from './components/LeadsModal'
@@ -13,11 +14,12 @@ export default function App() {
       <header className="app-header">
         <h1>Facebook Lead Finder</h1>
         <p className="app-subtitle">
-          Scrape Facebook groups for home service business leads using Apify
+          Find local business Facebook groups and scrape them for web design leads
         </p>
       </header>
 
       <main className="app-main">
+        <GroupFinder onAddGroups={addGroups} />
         <GroupManager onAddGroup={addGroup} onAddGroups={addGroups} />
         <GroupList
           groups={groups}
